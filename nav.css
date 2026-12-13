@@ -1,0 +1,36 @@
+.top-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 3px solid #ffb6c1;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.top-navbar a {
+    text-decoration: none;
+    color: #5a4a42;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.top-navbar a:hover,
+.top-navbar a.active {
+    background-color: #fff0f5;
+    color: #ff69b4;
+}
+
+body {
+    padding-top: 60px !important;
+}
